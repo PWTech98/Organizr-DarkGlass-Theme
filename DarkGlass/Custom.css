@@ -1,0 +1,1012 @@
+/* ==========================================================
+   ORGANIZR GLASS EDITION
+   Version 2.0
+   PWTech Portal
+   ========================================================== */
+
+
+/* ==========================================================
+   1. THEME VARIABLES
+   ========================================================== */
+
+:root {
+    --glass-bg: rgba(13, 25, 43, 0.68);
+    --glass-border: rgba(170, 215, 255, 0.22);
+    --glass-blur: 22px;
+
+    --accent: #59baff;
+    --accent-light: #91d7ff;
+
+    --text-primary: #f3f8ff;
+    --text-secondary: #a6bbd1;
+
+    --input-bg: rgba(10, 24, 42, 0.58);
+
+    /* Login appearance */
+    --login-glass-bg: rgba(15, 30, 50, 0.32);
+    --login-glass-blur: 30px;
+
+    /* Login position: positive values move it down */
+    --login-offset-y: 120px;
+}
+
+
+/* ==========================================================
+   2. GLOBAL BACKGROUND
+   ========================================================== */
+
+html,
+body {
+    min-height: 100%;
+    color: var(--text-primary);
+}
+
+body {
+    background:
+        radial-gradient(
+            ellipse at 80% 10%,
+            rgba(29, 117, 183, 0.28),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 10% 90%,
+            rgba(10, 80, 145, 0.25),
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            #030712 0%,
+            #09182b 45%,
+            #02050d 100%
+        ) !important;
+
+    background-attachment: fixed !important;
+}
+
+
+/* ==========================================================
+   3. GLASS PANELS
+   ========================================================== */
+
+.panel,
+.panel-default,
+.panel-primary,
+.card,
+.modal-content,
+.dropdown-menu,
+.well,
+.box {
+    background: var(--glass-bg) !important;
+
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+
+/* Panel headings */
+
+.panel-heading,
+.card-header,
+.box-header {
+    background: rgba(255, 255, 255, 0.035) !important;
+
+    border-bottom:
+        1px solid rgba(150, 210, 255, 0.12) !important;
+
+    color: var(--text-primary) !important;
+}
+
+
+/* ==========================================================
+   4. INPUT FIELDS
+   ========================================================== */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+textarea,
+select,
+.form-control {
+    background: var(--input-bg) !important;
+
+    color: #ffffff !important;
+
+    border:
+        1px solid rgba(160, 205, 245, 0.16) !important;
+
+    border-radius: 10px !important;
+
+    box-shadow:
+        inset 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+
+    transition: all 0.25s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.form-control:focus {
+    border-color: var(--accent) !important;
+
+    outline: none !important;
+
+    box-shadow:
+        0 0 0 3px rgba(75, 175, 255, 0.12),
+        0 0 18px rgba(75, 175, 255, 0.16) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #8198b1 !important;
+}
+
+
+/* ==========================================================
+   5. PRIMARY BUTTONS
+   ========================================================== */
+
+.btn-primary,
+button[type="submit"],
+input[type="submit"] {
+    background:
+        linear-gradient(
+            180deg,
+            #8dd6ff 0%,
+            #58b5f5 55%,
+            #318ed9 100%
+        ) !important;
+
+    color: #06182a !important;
+
+    border:
+        1px solid rgba(180, 230, 255, 0.6) !important;
+
+    border-radius: 10px !important;
+
+    font-weight: 600 !important;
+
+    box-shadow:
+        0 5px 20px rgba(50, 160, 255, 0.30),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+    transition: all 0.25s ease;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    background:
+        linear-gradient(
+            180deg,
+            #b1e6ff,
+            #65c5ff
+        ) !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 28px rgba(65, 175, 255, 0.45);
+}
+
+
+/* Secondary buttons */
+
+.btn-default,
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.055) !important;
+
+    color: #e4f2ff !important;
+
+    border:
+        1px solid rgba(180, 220, 255, 0.14) !important;
+
+    border-radius: 10px !important;
+}
+
+.btn-default:hover,
+.btn-secondary:hover {
+    background: rgba(90, 175, 255, 0.14) !important;
+
+    border-color:
+        rgba(110, 195, 255, 0.45) !important;
+}
+
+
+/* ==========================================================
+   6. TOP NAVIGATION
+   ========================================================== */
+
+.navbar,
+.navbar-default,
+.navbar-inverse,
+.topbar,
+.top-bar,
+#topbar,
+#top-bar,
+.navbar-header {
+    background: rgba(9, 23, 42, 0.72) !important;
+
+    backdrop-filter: blur(25px) saturate(140%);
+    -webkit-backdrop-filter: blur(25px) saturate(140%);
+
+    border-color:
+        rgba(120, 195, 255, 0.18) !important;
+
+    box-shadow:
+        0 4px 25px rgba(0, 0, 0, 0.25),
+        inset 0 -1px 0 rgba(110, 195, 255, 0.12);
+}
+
+.navbar a,
+.navbar i,
+.topbar a,
+.top-bar a {
+    color: #d8edff !important;
+}
+
+.navbar a:hover,
+.topbar a:hover,
+.top-bar a:hover {
+    background: rgba(75, 165, 255, 0.12) !important;
+    color: #ffffff !important;
+}
+
+
+/* ==========================================================
+   7. LEFT SIDEBAR
+   ========================================================== */
+
+.sidebar,
+.side-menu,
+.left-sidebar,
+#sidebar,
+.sidebar-nav,
+.navbar-static-side {
+    background: rgba(8, 20, 38, 0.76) !important;
+
+    backdrop-filter: blur(24px) saturate(140%);
+    -webkit-backdrop-filter: blur(24px) saturate(140%);
+
+    border-right:
+        1px solid rgba(120, 195, 255, 0.18) !important;
+
+    box-shadow:
+        5px 0 30px rgba(0, 0, 0, 0.22),
+        inset -1px 0 rgba(120, 195, 255, 0.08);
+}
+
+
+/* Sidebar links */
+
+.sidebar a,
+.side-menu a,
+.sidebar-nav a,
+#sidebar a {
+    background: transparent !important;
+
+    border: 1px solid transparent !important;
+    border-radius: 12px !important;
+
+    color: #b8cce0 !important;
+
+    transition: all 0.25s ease;
+}
+
+.sidebar a:hover,
+.side-menu a:hover,
+.sidebar-nav a:hover,
+#sidebar a:hover {
+    background: rgba(70, 160, 255, 0.14) !important;
+
+    border-color:
+        rgba(120, 200, 255, 0.30) !important;
+
+    color: #ffffff !important;
+
+    box-shadow:
+        0 0 18px rgba(60, 160, 255, 0.15),
+        inset 0 1px rgba(255, 255, 255, 0.08);
+}
+
+
+/* Active sidebar item */
+
+.sidebar .active > a,
+.side-menu .active > a,
+.sidebar-nav .active > a,
+#sidebar .active > a {
+    background: rgba(55, 155, 255, 0.20) !important;
+
+    border:
+        1px solid rgba(110, 195, 255, 0.40) !important;
+
+    color: #8bd5ff !important;
+
+    box-shadow:
+        0 0 22px rgba(55, 155, 255, 0.18),
+        inset 3px 0 #59baff;
+}
+
+
+/* Sidebar separators */
+
+.sidebar li,
+.side-menu li,
+.sidebar-nav li,
+.navbar-nav li {
+    border-color:
+        rgba(140, 200, 255, 0.10) !important;
+}
+
+
+/* Sidebar icons */
+
+.sidebar i,
+.side-menu i,
+.navbar i {
+    transition:
+        filter 0.25s ease,
+        transform 0.25s ease;
+}
+
+.sidebar a:hover i,
+.side-menu a:hover i {
+    filter:
+        drop-shadow(0 0 6px rgba(90, 190, 255, 0.55));
+
+    transform: scale(1.08);
+}
+
+
+/* ==========================================================
+   8. SETTINGS NAVIGATION
+   ========================================================== */
+
+/* Main settings navigation */
+
+.sttabs-main-settings-div > nav {
+    background: rgba(9, 23, 42, 0.75) !important;
+
+    backdrop-filter: blur(25px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(25px) saturate(150%) !important;
+
+    border:
+        1px solid rgba(145, 205, 255, 0.22) !important;
+
+    border-radius: 16px !important;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+
+    padding: 10px !important;
+}
+
+.sttabs-main-settings-div > nav > ul {
+    background: transparent !important;
+    border: none !important;
+}
+
+
+/* Settings navigation items */
+
+.sttabs-main-settings-div > nav > ul > li {
+    background: transparent !important;
+
+    border: 1px solid transparent !important;
+    border-radius: 12px !important;
+
+    overflow: hidden;
+
+    transition: all 0.25s ease !important;
+}
+
+.sttabs-main-settings-div > nav > ul > li > a {
+    background: transparent !important;
+
+    color: #d6eaff !important;
+
+    border: none !important;
+    border-radius: 12px !important;
+
+    transition: all 0.25s ease !important;
+}
+
+
+/* Remove original flip overlays */
+
+.sttabs-main-settings-div > nav > ul > li > a::after {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+
+/* Settings navigation hover */
+
+.sttabs-main-settings-div > nav > ul > li:hover {
+    background: rgba(75, 165, 255, 0.15) !important;
+
+    border-color:
+        rgba(120, 200, 255, 0.30) !important;
+
+    box-shadow:
+        0 0 20px rgba(65, 160, 255, 0.12) !important;
+}
+
+
+/* Active settings navigation */
+
+.sttabs-main-settings-div > nav > ul > li.tab-current {
+    background: rgba(65, 160, 255, 0.20) !important;
+
+    border:
+        1px solid rgba(110, 195, 255, 0.45) !important;
+
+    box-shadow:
+        0 0 22px rgba(65, 160, 255, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10) !important;
+}
+
+.sttabs-main-settings-div > nav > ul > li.tab-current > a,
+.sttabs-main-settings-div > nav > ul > li.tab-current > a span {
+    color: #8bd5ff !important;
+}
+
+
+/* Settings icons */
+
+.sttabs-main-settings-div > nav > ul > li > a::before {
+    color: #8bd5ff !important;
+}
+
+
+/* ==========================================================
+   9. SECONDARY SETTINGS TABS
+   ========================================================== */
+
+.nav-tabs,
+.customtab,
+.settings-tabs {
+    background: rgba(9, 23, 42, 0.68) !important;
+
+    backdrop-filter: blur(22px) saturate(145%);
+    -webkit-backdrop-filter: blur(22px) saturate(145%);
+
+    border:
+        1px solid rgba(145, 205, 255, 0.16) !important;
+
+    border-radius: 16px !important;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+    padding: 8px !important;
+}
+
+.nav-tabs > li > a,
+.customtab > li > a,
+.settings-tabs a {
+    background: transparent !important;
+
+    color: #c7dff2 !important;
+
+    border: 1px solid transparent !important;
+    border-radius: 10px !important;
+
+    transition: all 0.25s ease !important;
+}
+
+.nav-tabs > li > a:hover,
+.customtab > li > a:hover,
+.settings-tabs a:hover {
+    background: rgba(75, 165, 255, 0.13) !important;
+
+    border-color:
+        rgba(125, 205, 255, 0.20) !important;
+
+    color: #ffffff !important;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.customtab > li.active > a,
+.settings-tabs .active > a {
+    background: rgba(65, 160, 255, 0.18) !important;
+
+    border:
+        1px solid rgba(115, 195, 255, 0.32) !important;
+
+    color: #83d0ff !important;
+
+    box-shadow:
+        0 0 18px rgba(65, 160, 255, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+
+/* ==========================================================
+   10. LOGIN PAGE LAYOUT
+   ========================================================== */
+
+/* Main login wrapper */
+
+#login-area.show #wrapper.login-register {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    min-height: 100vh !important;
+    min-height: 100dvh !important;
+
+    height: auto !important;
+
+    padding: 20px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Login container */
+
+#login-area.show #wrapper .login-box.login-sidebar {
+    position: relative !important;
+
+    display: block !important;
+
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+
+    float: none !important;
+
+    width: 100% !important;
+    max-width: 440px !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    /* Remove original tall glass panel */
+
+    background: transparent !important;
+
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+    /* Single adjustable vertical offset */
+
+    transform: translateY(var(--login-offset-y)) !important;
+    -webkit-transform: translateY(var(--login-offset-y)) !important;
+
+    animation: none !important;
+}
+
+
+/* ==========================================================
+   11. PREMIUM GLASS LOGIN CARD
+   ========================================================== */
+
+.login-register .login-box .white-box {
+    position: relative;
+
+    width: 100% !important;
+
+    box-sizing: border-box !important;
+
+    background: var(--login-glass-bg) !important;
+
+    backdrop-filter:
+        blur(var(--login-glass-blur))
+        saturate(160%)
+        brightness(1.12) !important;
+
+    -webkit-backdrop-filter:
+        blur(var(--login-glass-blur))
+        saturate(160%)
+        brightness(1.12) !important;
+
+    border:
+        1px solid rgba(220, 240, 255, 0.38) !important;
+
+    border-radius: 24px !important;
+
+    padding: 35px !important;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        0 0 35px rgba(65, 165, 255, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.06) !important;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Glass reflection */
+
+.login-register .login-box .white-box::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 45%;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.12),
+            rgba(255, 255, 255, 0.025) 45%,
+            transparent
+        );
+
+    pointer-events: none;
+
+    border-radius: 24px 24px 0 0;
+
+    z-index: 0;
+}
+
+.login-register .login-box .white-box > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Login card hover */
+
+.login-register .login-box .white-box:hover {
+    border-color:
+        rgba(170, 220, 255, 0.55) !important;
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.40),
+        0 0 45px rgba(65, 165, 255, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.40) !important;
+}
+
+
+/* ==========================================================
+   12. LOGIN TITLE
+   ========================================================== */
+
+.login-register #login-logo h1 {
+    color: #ffffff !important;
+
+    font-size: 28px !important;
+    font-weight: 600 !important;
+
+    text-align: center !important;
+
+    margin-bottom: 25px !important;
+
+    text-shadow:
+        0 2px 15px rgba(0, 0, 0, 0.35),
+        0 0 20px rgba(120, 200, 255, 0.18);
+}
+
+
+/* ==========================================================
+   13. LOGIN ACCORDION
+   ========================================================== */
+
+.login-register #login-panels {
+    background: transparent !important;
+
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.login-register #login-panels .panel {
+    background: rgba(8, 22, 40, 0.38) !important;
+
+    backdrop-filter: blur(15px) saturate(140%);
+    -webkit-backdrop-filter: blur(15px) saturate(140%);
+
+    border:
+        1px solid rgba(180, 220, 255, 0.25) !important;
+
+    border-radius: 12px !important;
+
+    margin-bottom: 10px !important;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.18),
+        inset 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+
+
+/* Accordion headings */
+
+.login-register #login-panels .panel-heading {
+    background: rgba(12, 30, 52, 0.30) !important;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-bottom:
+        1px solid rgba(170, 215, 255, 0.12) !important;
+
+    color: #d8ecff !important;
+}
+
+
+/* Accordion body */
+
+.login-register #login-panels .panel-body,
+.login-register #login-panels .panel-wrapper {
+    background: rgba(8, 20, 38, 0.20) !important;
+
+    border: none !important;
+}
+
+
+/* ==========================================================
+   14. LOGIN INPUTS AND BUTTONS
+   ========================================================== */
+
+.login-register .white-box input.form-control {
+    background: rgba(5, 18, 35, 0.35) !important;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border:
+        1px solid rgba(180, 220, 255, 0.25) !important;
+
+    border-radius: 10px !important;
+
+    color: #ffffff !important;
+}
+
+.login-register .white-box .btn-primary {
+    background:
+        linear-gradient(
+            180deg,
+            #8dd6ff,
+            #4baaf0
+        ) !important;
+
+    color: #06182a !important;
+
+    border-radius: 10px !important;
+
+    box-shadow:
+        0 6px 22px rgba(60, 160, 255, 0.30);
+}
+
+
+/* Registration and password recovery */
+
+.login-register #registerForm,
+.login-register #recoverform {
+    background: transparent !important;
+
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* ==========================================================
+   15. TABLES
+   ========================================================== */
+
+.table {
+    background: transparent !important;
+    color: #e6f2ff !important;
+}
+
+.table > thead > tr > th {
+    border-bottom:
+        1px solid rgba(150, 205, 255, 0.20) !important;
+}
+
+.table > tbody > tr > td {
+    border-top:
+        1px solid rgba(150, 205, 255, 0.09) !important;
+}
+
+.table-hover > tbody > tr:hover {
+    background: rgba(80, 165, 255, 0.09) !important;
+}
+
+
+/* ==========================================================
+   16. TEXT AND LINKS
+   ========================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #f3f8ff;
+}
+
+a {
+    color: #79caff;
+}
+
+a:hover {
+    color: #b5e5ff;
+}
+
+
+/* ==========================================================
+   17. DROPDOWN MENUS
+   ========================================================== */
+
+.navbar .dropdown-menu,
+.sidebar .dropdown-menu {
+    background: rgba(10, 24, 44, 0.90) !important;
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border:
+        1px solid rgba(140, 205, 255, 0.20) !important;
+
+    border-radius: 14px !important;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.40);
+}
+
+
+/* ==========================================================
+   18. MODALS
+   ========================================================== */
+
+.modal-backdrop {
+    background: #020712 !important;
+}
+
+.modal-backdrop.in {
+    opacity: 0.75 !important;
+}
+
+.modal-header,
+.modal-footer {
+    border-color:
+        rgba(160, 210, 255, 0.12) !important;
+}
+
+
+/* ==========================================================
+   19. SCROLLBARS
+   ========================================================== */
+
+::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #07111f;
+}
+
+::-webkit-scrollbar-thumb {
+    background:
+        linear-gradient(
+            180deg,
+            #24547b,
+            #3d92cb
+        );
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5abaff;
+}
+
+
+/* ==========================================================
+   20. CHECKBOXES
+   ========================================================== */
+
+input[type="checkbox"] {
+    accent-color: var(--accent);
+}
+
+
+/* ==========================================================
+   21. MOBILE RESPONSIVENESS
+   ========================================================== */
+
+@media (max-width: 768px) {
+
+    :root {
+        --login-offset-y: 0px;
+    }
+
+    #login-area.show #wrapper.login-register {
+        padding: 15px !important;
+    }
+
+    #login-area.show #wrapper .login-box.login-sidebar {
+        max-width: 100% !important;
+    }
+
+    .login-register .login-box .white-box {
+        padding: 24px !important;
+        border-radius: 18px !important;
+    }
+
+    .panel,
+    .card,
+    .modal-content {
+        border-radius: 14px !important;
+    }
+
+    .btn-primary {
+        min-height: 42px;
+    }
+
+    .nav-tabs,
+    .customtab,
+    .settings-tabs {
+        padding: 5px !important;
+        border-radius: 12px !important;
+    }
+}
+
+
+/* ==========================================================
+   22. ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+    }
+
+    .btn-primary:hover,
+    button[type="submit"]:hover,
+    input[type="submit"]:hover {
+        transform: none;
+    }
+}
+
+
+/* ==========================================================
+   END OF ORGANIZR GLASS EDITION v2.0
+   ========================================================== */
