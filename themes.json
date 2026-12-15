@@ -1,5 +1,21 @@
-Name: PWTech Dark Glass
-Author: PWTech98
-Version: 2.0
-Description: Dark blue glassmorphism theme for Organizr v2.
-CSS: DarkGlass/custom.css
+{
+  "PWTech Dark Glass": {
+    "repo": "https://github.com/PWTech98/Organizr-DarkGlass-Theme",
+    "author": "PWTech98",
+    "category": "Community",
+    "description": "Dark blue glassmorphism theme for Organizr v2.",
+    "icon": null,
+    "contact": null,
+    "website": "https://github.com/PWTech98/Organizr-DarkGlass-Theme",
+    "version": "2.0",
+    "minimum_organizr_version": "2.1.1690",
+    "release_date": "2026-12-15",
+    "last_updated": "2026-12-15",
+    "github_folder": "DarkGlass",
+    "project_folder": "DarkGlass",
+    "license": "personal,business",
+    "images": {},
+    "css": {},
+    "javascript": {}
+  }
+}
