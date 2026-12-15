@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512"
+     height="512"
+     viewBox="0 0 512 512">
+
+  <defs>
+
+    <!-- Main dark glass background -->
+    <linearGradient id="glassBackground"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24496B"/>
+      <stop offset="45%" stop-color="#102B49"/>
+      <stop offset="100%" stop-color="#030D20"/>
+    </linearGradient>
+
+    <!-- Frosted glass highlight -->
+    <linearGradient id="glassReflection"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"
+            stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#FFFFFF"
+            stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Blue border gradient -->
+    <linearGradient id="borderGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5E6FF"/>
+      <stop offset="45%" stop-color="#45B9FF"/>
+      <stop offset="100%" stop-color="#1375C5"/>
+    </linearGradient>
+
+    <!-- PW lettering -->
+    <linearGradient id="letterGradient"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#B8EDFF"/>
+      <stop offset="100%" stop-color="#58BFFF"/>
+    </linearGradient>
+
+    <!-- Outer blue glow -->
+    <filter id="outerGlow"
+            x="-30%" y="-30%"
+            width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <!-- Letter glow -->
+    <filter id="textGlow"
+            x="-30%" y="-30%"
+            width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <!-- Glass clipping -->
+    <clipPath id="roundedClip">
+      <rect x="16" y="16"
+            width="480" height="480"
+            rx="86"/>
+    </clipPath>
+
+  </defs>
+
+  <!-- Soft glowing outer border -->
+  <rect x="16" y="16"
+        width="480" height="480"
+        rx="86"
+        fill="none"
+        stroke="#29B8FF"
+        stroke-width="10"
+        opacity="0.55"
+        filter="url(#outerGlow)"/>
+
+  <!-- Main glass tile -->
+  <rect x="16" y="16"
+        width="480" height="480"
+        rx="86"
+        fill="url(#glassBackground)"
+        stroke="url(#borderGradient)"
+        stroke-width="5"/>
+
+  <!-- Glass reflection -->
+  <g clip-path="url(#roundedClip)">
+
+    <path d="
+      M 16 16
+      H 496
+      V 165
+      C 350 225, 160 185, 16 255
+      Z"
+      fill="url(#glassReflection)"/>
+
+    <!-- Subtle diagonal reflection -->
+    <path d="
+      M 300 16
+      H 430
+      L 100 496
+      H 16
+      Z"
+      fill="#FFFFFF"
+      opacity="0.035"/>
+
+  </g>
+
+  <!-- Inner glass edge -->
+  <rect x="27" y="27"
+        width="458" height="458"
+        rx="76"
+        fill="none"
+        stroke="#C4EEFF"
+        stroke-opacity="0.18"
+        stroke-width="2"/>
+
+  <!-- Soft glow behind PW -->
+  <text x="256"
+        y="300"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="190"
+        font-weight="800"
+        letter-spacing="-10"
+        fill="#49C7FF"
+        opacity="0.65"
+        filter="url(#textGlow)">PW</text>
+
+  <!-- Main PW lettering -->
+  <text x="256"
+        y="300"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="190"
+        font-weight="800"
+        letter-spacing="-10"
+        fill="url(#letterGradient)"
+        stroke="#DDF7FF"
+        stroke-width="1">PW</text>
+
+</svg>
