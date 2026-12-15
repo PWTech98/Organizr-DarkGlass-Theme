@@ -15,7 +15,7 @@
     "project_folder": "DarkGlass",
     "license": "personal,business",
     "images": {},
-    "css": {},
+    "css": {DarkGlass/Custom.css},
     "javascript": {}
   }
 }
